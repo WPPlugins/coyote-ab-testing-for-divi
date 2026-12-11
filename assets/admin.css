@@ -1,0 +1,32 @@
+/* Coyote A/B Testing for Divi: admin screens */
+.cabt .cabt-box {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 16px 20px;
+	margin: 16px 0;
+	max-width: 960px;
+}
+.cabt .cabt-box h2 { margin-top: 0; }
+.cabt .cabt-tests,
+.cabt .cabt-results { max-width: 1002px; margin-top: 16px; }
+.cabt .num { text-align: right; }
+.cabt .cabt-steps { margin-left: 20px; }
+.cabt .cabt-list { list-style: disc; margin-left: 20px; }
+.cabt .cabt-radio { display: block; margin: 4px 0; }
+.cabt .cabt-subfield { margin: 12px 0 2px; }
+.cabt .cabt-inline-form { display: inline-block; margin: 0 8px 8px 0; }
+.cabt .cabt-actions { margin-top: 16px; }
+.cabt .cabt-danger { color: #b32d2e; }
+.cabt .cabt-classes td { padding: 4px 24px 4px 0; vertical-align: top; }
+.cabt .cabt-classes code { font-size: 14px; user-select: all; }
+.cabt .cabt-verdict { font-size: 15px; padding: 10px 12px; border-left: 4px solid #dcdcde; background: #f6f7f7; }
+.cabt .cabt-verdict-winner,
+.cabt .cabt-verdict-original { border-left-color: #00a32a; background: #edfaef; }
+.cabt .cabt-verdict-close { border-left-color: #dba617; background: #fcf9e8; }
+.cabt .cabt-winner td { background: #edfaef; }
+.cabt .cabt-status { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 10px; background: #f0f0f1; color: #50575e; vertical-align: middle; }
+.cabt .cabt-status-running { background: #edfaef; color: #00701a; }
+.cabt .cabt-status-paused { background: #fcf9e8; color: #8a6116; }
+.cabt .cabt-status-ended { background: #f0f6fc; color: #135e96; }
+.cabt h1 .cabt-status { margin-left: 8px; }
